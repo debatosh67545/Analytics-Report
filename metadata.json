@@ -1,0 +1,6 @@
+{
+  "name": "Explainable Business Analytics",
+  "description": "Enterprise AI-powered explainable business analytics, KPI dashboards, predictive modeling, SHAP/LIME explanation engines, and interactive decision support assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
